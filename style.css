@@ -161,6 +161,37 @@ hr {
   margin-top: 0.5rem;
 }
 
+/* Screenshots and video */
+.shots {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+}
+.shots li { margin: 0; }
+.shots img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+}
+.shots a { display: block; }
+.shots a:hover img { border-color: var(--ink); }
+
+.demo-video {
+  display: block;
+  width: 100%;
+  max-width: 17rem;
+  height: auto;
+  margin: 1.5rem auto;
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  background: var(--card);
+}
+
 /* Feature list */
 .features {
   list-style: none;
