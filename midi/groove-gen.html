@@ -171,7 +171,7 @@ function store(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
 /* ---------- state ---------- */
 const DEF_S={tv:2,root:3,scale:'mineur',bassOct:3,subMode:'fold',chBite:10,chSub:2,
   ch:{kick:9,gkick:1,clap:11,snare:3,hat:12,ohat:4,perc1:5,perc2:6,poly:7,shaker:8},drumNote:60,
-  clock:'ext',timing:'auto',bpm:124,comp:0,inId:'',outId:'',sendBass:true,sendDrums:true,auto:false};
+  clock:'ext',timing:'auto',bpm:131,comp:0,inId:'',outId:'',sendBass:true,sendDrums:true,auto:false};
 let S=load('gg-s',DEF_S);const oldTpl=S.tv!==2; S={...clone(DEF_S),...S,ch:{...DEF_S.ch,...(S.ch||{})}};
 if(oldTpl){S.ch=clone(DEF_S.ch);S.chBite=10;S.chSub=2;S.tv=2;}
 
